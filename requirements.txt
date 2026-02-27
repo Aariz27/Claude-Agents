@@ -1,0 +1,6 @@
+playwright
+Pillow
+reportlab
+openai
+anthropic
+python-dotenv

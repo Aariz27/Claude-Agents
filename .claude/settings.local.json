@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(test -f \"/Users/aarizsajan/Documents/Claude Agents/lead_magnet_agent/.env\")"
+    ]
+  }
+}
