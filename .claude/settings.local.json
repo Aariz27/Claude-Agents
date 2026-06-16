@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(test -f \"/Users/aarizsajan/Documents/Claude Agents/lead_magnet_agent/.env\")"
+      "Bash(test -f \"/Users/aarizsajan/Documents/Claude Agents/lead_magnet_agent/.env\")",
+      "mcp__2510a26f-3d02-4c58-b8ce-01b5f1a46acc__search_files"
     ]
   }
 }
